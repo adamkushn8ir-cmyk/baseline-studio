@@ -14,4 +14,4 @@ Baseline Studio started as a general video editor. Tennis took it over.
 
 **December 2026.** The app checks its own films before showing them, and work starts on reading both players in a match. Every screen is redesigned around your footage, and the new home page goes live.
 
-As of 24 December that is about 4,500 commits.
+As of 24 December that is about 4,500 commits. The tests grew with it: 775 test files on 7 October, 1,164 on 24 December.

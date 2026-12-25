@@ -23,6 +23,8 @@ A finished edit is scored on 24 measures against the range a professional sports
 - A bug fix comes with a test that fails without the fix.
 - Every example sentence in the guide is run through the real editor.
 - The wording is tested too. No screen is allowed to offer something that leads nowhere.
+- Model files are checked against a checksum before they're used. One that is missing or doesn't match is reported as unavailable, and the rest of the app carries on.
+- The numbers the tennis reading depends on are kept in one profile file, apart from the code that uses them, so changing a threshold never means changing the method.
 
 ## Knowing when to say nothing
 
